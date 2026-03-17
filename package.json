@@ -1,0 +1,8 @@
+{
+  "name": "test-node-calculator",
+  "version": "1.0.0",
+  "description": "Node.js calculator for CodeSense multi-stack testing",
+  "scripts": {
+    "test": "node --test"
+  }
+}
